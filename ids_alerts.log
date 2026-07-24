@@ -1,0 +1,46 @@
+2026-07-24 11:55:05 | INFO | ============================================================
+2026-07-24 11:55:05 | INFO | IDS iniciado. Monitorando tráfego...
+2026-07-24 11:55:05 | INFO | Interface: automática | Janela: 10s | Limites -> portas: 15, SYN: 50, ICMP: 50
+2026-07-24 11:55:05 | INFO | Pressione Ctrl+C para parar.
+2026-07-24 11:55:05 | INFO | ============================================================
+2026-07-24 11:55:05 | ERROR | Permissão negada. Rode este script como root/administrador.
+2026-07-24 11:55:05 | INFO | Resumo: 0 pacotes analisados, 0 alerta(s) gerado(s).
+2026-07-24 11:55:05 | INFO | IDS finalizado.
+2026-07-24 11:55:26 | INFO | ============================================================
+2026-07-24 11:55:26 | INFO | IDS iniciado. Monitorando tráfego...
+2026-07-24 11:55:26 | INFO | Interface: automática | Janela: 10s | Limites -> portas: 15, SYN: 50, ICMP: 50
+2026-07-24 11:55:26 | INFO | Pressione Ctrl+C para parar.
+2026-07-24 11:55:26 | INFO | ============================================================
+2026-07-24 11:55:26 | ERROR | Permissão negada. Rode este script como root/administrador.
+2026-07-24 11:55:26 | INFO | Resumo: 0 pacotes analisados, 0 alerta(s) gerado(s).
+2026-07-24 11:55:26 | INFO | IDS finalizado.
+2026-07-24 11:59:16 | INFO | ============================================================
+2026-07-24 11:59:16 | INFO | IDS iniciado. Monitorando tráfego...
+2026-07-24 11:59:16 | INFO | Interface: automática | Janela: 10s | Limites -> portas: 15, SYN: 50, ICMP: 50
+2026-07-24 11:59:16 | INFO | Pressione Ctrl+C para parar.
+2026-07-24 11:59:16 | INFO | ============================================================
+2026-07-24 12:01:15 | INFO | Resumo: 155 pacotes analisados, 0 alerta(s) gerado(s).
+2026-07-24 12:01:15 | INFO | IDS finalizado.
+2026-07-24 12:01:16 | INFO | ============================================================
+2026-07-24 12:01:16 | INFO | IDS iniciado. Monitorando tráfego...
+2026-07-24 12:01:16 | INFO | Interface: automática | Janela: 10s | Limites -> portas: 15, SYN: 50, ICMP: 50
+2026-07-24 12:01:16 | INFO | Pressione Ctrl+C para parar.
+2026-07-24 12:01:16 | INFO | ============================================================
+2026-07-24 12:01:27 | INFO | Resumo: 12 pacotes analisados, 0 alerta(s) gerado(s).
+2026-07-24 12:01:27 | INFO | IDS finalizado.
+2026-07-24 12:01:28 | INFO | ============================================================
+2026-07-24 12:01:28 | INFO | IDS iniciado. Monitorando tráfego...
+2026-07-24 12:01:28 | INFO | Interface: automática | Janela: 10s | Limites -> portas: 15, SYN: 50, ICMP: 50
+2026-07-24 12:01:28 | INFO | Pressione Ctrl+C para parar.
+2026-07-24 12:01:28 | INFO | ============================================================
+2026-07-24 12:01:33 | INFO | Resumo: 7 pacotes analisados, 0 alerta(s) gerado(s).
+2026-07-24 12:01:33 | INFO | IDS finalizado.
+2026-07-24 12:03:43 | INFO | ============================================================
+2026-07-24 12:03:43 | INFO | IDS iniciado. Monitorando tráfego...
+2026-07-24 12:03:43 | INFO | Interface: lo | Janela: 5s | Limites -> portas: 5, SYN: 50, ICMP: 50
+2026-07-24 12:03:43 | INFO | Pressione Ctrl+C para parar.
+2026-07-24 12:03:43 | INFO | ============================================================
+2026-07-24 12:03:49 | WARNING | [PORT SCAN] Origem: 127.0.0.1 | 5 portas distintas tentadas em 5s (limite: 5)
+2026-07-24 12:03:49 | WARNING | [SYN FLOOD] Origem: 127.0.0.1 | 50 pacotes SYN em 5s (limite: 50)
+2026-07-24 12:08:22 | INFO | Resumo: 158 pacotes analisados, 2 alerta(s) gerado(s).
+2026-07-24 12:08:22 | INFO | IDS finalizado.
